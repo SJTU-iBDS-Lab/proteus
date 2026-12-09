@@ -122,3 +122,15 @@ structured output handling.
 ## Citation
 
 If you use PROTEUS in your research, please cite the **NeurIPS 2026** paper.
+
+```bibtex
+@misc{zhou2026proteusselfevolvingredteam,
+  title={Proteus: A Self-Evolving Red Team for Agent Skill Ecosystems},
+  author={Zhaojiacheng Zhou and Kaixiang Wang and Yanzhi Li and Hefeng Zhou and Jiong Lou and Jie Li},
+  year={2026},
+  eprint={2605.11891},
+  archivePrefix={arXiv},
+  primaryClass={cs.CR},
+  url={https://arxiv.org/abs/2605.11891},
+}
+```
